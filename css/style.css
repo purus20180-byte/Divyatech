@@ -94,6 +94,7 @@ textarea {
   --accent: #17843c;
   --accent-dark: #10632c;
   --accent-soft: rgba(23, 132, 60, 0.1);
+  --hero-bg: #e6f4ec;
   --radius: 14px;
   --max-width: 1080px;
 }
@@ -213,6 +214,15 @@ main {
 /* Hero */
 .hero {
   padding: 6rem 0 5rem;
+}
+
+/* Green hero band — bleeds over main's side padding so the
+   background reads as a full section, like .section.alt */
+.hero-green {
+  background: var(--hero-bg);
+  margin: 0 -1.5rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .page-hero {
